@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shon Biju · New Certifications</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg: #F8F7F3;        
+  --bg-alt: #F0EFE9;    
+  --card: #FFFFFF;
+  --text-main: #2D312E; 
+  --text-soft: #5C635E; 
+  --accent: #6C826B;    
+  --accent-light: #E3EAE3;
+  --border: #E5E2D9;
+  --shadow: 0 10px 40px -10px rgba(45, 49, 46, 0.08);
+  --shadow-lg: 0 24px 60px -15px rgba(45, 49, 46, 0.15);
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans', sans-serif;background:var(--bg);color:var(--text-main);line-height:1.7;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+.container{max-width:1100px;margin:0 auto;padding:0 2rem}
+section{padding:6rem 0;position:relative}
+
+/* TOP BAR */
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(248, 247, 243, 0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.top-bar-inner{max-width:1300px;margin:0 auto;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1.5rem}
+.brand{font-family:'Playfair Display', serif;font-size:1.5rem;font-weight:600;color:var(--text-main);text-decoration:none;letter-spacing:-0.02em;white-space:nowrap;}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center}
+.nav-links a{color:var(--text-soft);text-decoration:none;font-size:.85rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;transition:color .3s;white-space:nowrap;}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+
+/* Section Headers */
+.section-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:4rem;}
+.section-head .num{font-family:'Playfair Display', serif;font-size:1rem;color:var(--accent);letter-spacing:.1em;margin-bottom:.5rem;font-style:italic;}
+.section-head h2{font-family:'Playfair Display', serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:500;color:var(--text-main);}
+
+/* Cards & Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:2.5rem;display:flex;flex-direction:column;transition:all .4s ease;text-decoration:none;color:inherit;box-shadow:var(--shadow);}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--accent-light);}
+.card h3{font-family:'Playfair Display', serif;font-size:1.4rem;font-weight:600;margin-bottom:.8rem;color:var(--text-main);}
+.card p{font-size:.95rem;color:var(--text-soft);flex-grow:1;margin-bottom:1.5rem;font-weight:300;}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.85rem 1.6rem;font-size:.85rem;font-weight:500;letter-spacing:.03em;text-decoration:none;border-radius:6px;transition:all .3s;cursor:pointer;border:1px solid transparent;font-family:'DM Sans', sans-serif;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#586B57;transform:translateY(-2px);box-shadow:0 4px 12px rgba(108, 130, 107, 0.3);}
+.btn-sm{padding:.5rem 1rem;font-size:.8rem;}
+
+footer{border-top:1px solid var(--border);padding:3rem 0;text-align:center;font-size:.9rem;color:var(--text-soft);background:var(--bg-alt);}
+footer a{color:var(--accent);text-decoration:none;font-weight:500;}
+
+@media(max-width:1024px){.nav-links{gap:1rem}.nav-links a{font-size:.75rem}}
+@media(max-width:860px){.nav-links{display:none}section{padding:4rem 0}.page-hero{padding:8rem 0 4rem}}
+@media(max-width:480px){.container{padding:0 1.2rem}.top-bar-inner{padding:1rem 1.2rem}.card{padding: 1.5rem;}}
+</style>
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a href="index.html" class="brand">Shon <span>·</span> Biju</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#odin-project">Odin</a></li>
+        <li><a href="class-activities.html">Activities</a></li>
+        <li><a href="homeworks.html">Homeworks</a></li>
+        <li><a href="index.html#portfolio">Projects</a></li>
+        <li><a href="index.html#certifications">Certifications</a></li>
+        <li><a href="new-certification.html" class="active">New Certs</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="certifications" style="padding-top: 10rem;">
+    <div class="container">
+      <div class="section-head">
+        <span class="num">✦</span>
+        <h2>IBM SkillsBuild Certifications</h2>
+      </div>
+      
+      <div class="grid">
+        <!-- 1 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>AI Fundamentals: Foundations for Understanding AI</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/cc7ddabb-eb75-4058-ae9d-f75d6dd31df5/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 2 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>AI Fundamentals: Language and Vision in AI</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/de15a6be-228e-4870-8322-965c3bf57ca3/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 3 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>AI Literacy</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/cf6d2617-2609-4412-80fb-ae197c738e8e/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 4 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>AI-Enabled Applications for Customer Service</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/c2ef98b2-95fe-4339-8d7e-30cc7b761dd8/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 5 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Artificial Intelligence Fundamentals</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/c074475f-1b5c-4c49-8500-b7c0d2fc1187/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 6 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Craft Precise Prompts for AI Models</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/f6347953-ad01-4c17-8baa-4d44d6ed7029/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 7 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Explore Emerging Tech</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/89f47b3f-0361-4626-8fdb-e9e6866777d8/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 8 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Generative AI Essentials: Using LLMs to Work with Data</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/63a66d2c-0d9c-4be6-a5d1-9f7875a3973a/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 9 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Getting Started with Generative AI</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/019da37d-6af4-4379-8716-8644ce174e4d/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 10 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Make Agentic AI Work for You</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/35096c07-132c-4a7e-a042-a8bd11123ec0/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+        <!-- 11 -->
+        <div class="card" style="text-align:center; padding:2rem;">
+          <h3>Retrieval-Augmented Generation for Enhanced AI Outputs</h3>
+          <p>IBM SkillsBuild · Credly</p>
+          <a href="https://www.credly.com/badges/1d97b1ca-094c-4f04-9c5c-3256d727d712/public_url" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-certificate"></i> Verify on Credly</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Shon Biju · Riga, Latvia</p>
+</footer>
+
+</body>
+</html>
